@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offerte verificate</title>
+<style>
+  :root { color-scheme: light dark; --muted: #777; --good: #0a7d3c; --line: #ddd; }
+  body { font: 16px/1.4 system-ui, sans-serif; margin: 0 auto; max-width: 900px; padding: 16px; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  .note { color: var(--muted); font-size: .9rem; margin: 0 0 16px; }
+  .offer { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+  .offer img { width: 96px; height: 96px; object-fit: contain; background: #fff; border-radius: 6px; }
+  .title { font-weight: 600; text-decoration: none; color: inherit; }
+  .title:hover { text-decoration: underline; }
+  .price { font-size: 1.2rem; font-weight: 700; margin-right: 8px; }
+  .discount { color: var(--good); font-weight: 700; }
+  .meta { color: var(--muted); font-size: .85rem; }
+  #empty { color: var(--muted); }
+</style>
+</head>
+<body>
+<h1>Offerte verificate</h1>
+<p class="note">Lo sconto è calcolato sul <strong>prezzo più basso degli ultimi 30 giorni</strong>, non sul prezzo consigliato.
+  Prezzi controllati automaticamente su Amazon.it: possono cambiare in ogni momento. <span id="updated"></span></p>
+<div id="offers"></div>
+<p id="empty" hidden>Nessuna offerta attiva in questo momento.</p>
+<script>
+  const euro = (n) => n == null ? '' : n.toLocaleString('it-IT', { style: 'currency', currency: 'EUR' });
+  const when = (iso) => iso ? new Date(iso).toLocaleString('it-IT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';
+  const SOURCES = { amazon: 'minimo a 30 giorni su Amazon', idealo: 'minimo a 30 giorni su idealo',
+    'amazon+keepa': 'più basso fra minimo a 30 giorni Amazon e media a 90 giorni Keepa',
+    'amazon+idealo': 'più basso fra minimo a 30 giorni Amazon e idealo' };
+
+  function card(o) {
+    const el = document.createElement('div');
+    el.className = 'offer';
+    const img = document.createElement('img');
+    img.src = o.imageUrl || ''; img.alt = ''; img.loading = 'lazy';
+    const body = document.createElement('div');
+    const link = document.createElement('a');
+    link.className = 'title'; link.href = o.url; link.target = '_blank'; link.rel = 'noopener nofollow';
+    link.textContent = o.title;
+    const price = document.createElement('div');
+    price.innerHTML = '<span class="price"></span><span class="discount"></span>';
+    price.querySelector('.price').textContent = euro(o.price);
+    price.querySelector('.discount').textContent = `-${o.discountPct}% (risparmi ${euro(o.saving)})`;
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    meta.textContent = `Riferimento ${euro(o.referencePrice)}: ${SOURCES[o.referenceSource] || o.referenceSource} · ${o.category || ''} · controllato il ${when(o.checkedAt)}`;
+    body.append(link, price, meta);
+    el.append(img, body);
+    return el;
+  }
+
+  fetch('offers.json', { cache: 'no-store' })
+    .then((r) => r.json())
+    .then((data) => {
+      document.getElementById('updated').textContent = `Aggiornato il ${when(data.generatedAt)}.`;
+      const list = document.getElementById('offers');
+      data.offers.forEach((o) => list.append(card(o)));
+      document.getElementById('empty').hidden = data.offers.length > 0;
+    })
+    .catch(() => { document.getElementById('empty').hidden = false; });
+</script>
+</body>
+</html>

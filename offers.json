@@ -1,0 +1,33 @@
+{
+ "generatedAt": "2026-12-04T15:51:50+00:00",
+ "offers": [
+  {
+   "asin": "B0GVRB5HS2",
+   "title": "Acer Scheda di memoria MSC100 Micro SDXC da 128 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 45 MB/s in scrittura, per giochi NS, GoPro, Dash Cam/Action Camera",
+   "url": "https://www.amazon.it/dp/B0GVRB5HS2",
+   "imageUrl": "https://m.media-amazon.com/images/I/51+GWUlmmoL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 27.99,
+   "referencePrice": 32.99,
+   "referenceSource": "amazon",
+   "saving": 5,
+   "discountPct": 15,
+   "publishedAt": "2026-12-04T14:52:23.502Z",
+   "checkedAt": "2026-12-04T14:52:23.502Z"
+  },
+  {
+   "asin": "B0GLPX26C6",
+   "title": "HP 302XL/304XL Nero, Cartuccia Inchiostro Originale, Alta Capacità",
+   "url": "https://www.amazon.it/dp/B0GLPX26C6",
+   "imageUrl": "https://m.media-amazon.com/images/I/71mNaJ9r6iL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 31.9,
+   "referencePrice": 36.6,
+   "referenceSource": "amazon",
+   "saving": 4.7,
+   "discountPct": 13,
+   "publishedAt": "2026-12-04T14:39:40.876Z",
+   "checkedAt": "2026-12-04T14:39:40.876Z"
+  }
+ ]
+}
