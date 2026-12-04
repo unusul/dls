@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-04T16:59:46+00:00",
+ "generatedAt": "2026-12-04T17:20:04+00:00",
  "offers": [
+  {
+   "asin": "B08TP4QYT2",
+   "title": "Fujifilm Fujinon XF27mm F2.8 R WR",
+   "url": "https://www.amazon.it/dp/B08TP4QYT2",
+   "imageUrl": "https://m.media-amazon.com/images/I/71icG3QfJSL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 341.11,
+   "referencePrice": 501.25,
+   "referenceSource": "keepa",
+   "saving": 160.14,
+   "discountPct": 32,
+   "publishedAt": "2026-12-04T17:17:28.700Z",
+   "checkedAt": "2026-12-04T17:17:28.700Z"
+  },
   {
    "asin": "B0G1MQVVGZ",
    "title": "GIGABYTE H610M D3W WIFI6 Scheda Madre - Supporta CPU Intel Core di 14ª generazione, VRM a 5+1+1 fasi, fino a 5600MHz DDR4, 1xPCIe 3.0 M.2, Wi-Fi 6, LAN 1GbE, USB 3.2 Gen 1",
