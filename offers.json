@@ -1,6 +1,48 @@
 {
- "generatedAt": "2026-12-04T17:30:07+00:00",
+ "generatedAt": "2026-12-04T17:40:09+00:00",
  "offers": [
+  {
+   "asin": "B0G6LCC42J",
+   "title": "Nothing Headphone (a) Cuffie Wireless Over Ear con Cancellazione Attiva del Rumore, fino a 135h Autonomia, Hi-Res, Spatial Audio, Controlli Tattili – Nero",
+   "url": "https://www.amazon.it/dp/B0G6LCC42J?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71obo45RWxL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 98,
+   "referencePrice": 133.46,
+   "referenceSource": "keepa",
+   "saving": 35.46,
+   "discountPct": 27,
+   "publishedAt": "2026-12-04T17:38:29.431Z",
+   "checkedAt": "2026-12-04T17:38:29.431Z"
+  },
+  {
+   "asin": "B0HBXKGYS5",
+   "title": "Sony WH-1000XM4C Cuffie Wireless con Cancellazione Rumore",
+   "url": "https://www.amazon.it/dp/B0HBXKGYS5?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61uD196qHPL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 179,
+   "referencePrice": 238.22,
+   "referenceSource": "keepa",
+   "saving": 59.22,
+   "discountPct": 25,
+   "publishedAt": "2026-12-04T17:36:31.072Z",
+   "checkedAt": "2026-12-04T17:36:31.072Z"
+  },
+  {
+   "asin": "B09Y2MYL5C",
+   "title": "Sony WH-1000XM5 Premium Cuffie bluetooth con Cancellazione Rumore",
+   "url": "https://www.amazon.it/dp/B09Y2MYL5C?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61fxPWFu6aL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 179,
+   "referencePrice": 215.92,
+   "referenceSource": "keepa",
+   "saving": 36.92,
+   "discountPct": 17,
+   "publishedAt": "2026-12-04T17:31:59.902Z",
+   "checkedAt": "2026-12-04T17:31:59.902Z"
+  },
   {
    "asin": "B0FMGSJN6H",
    "title": "JBL Grip, Speaker Bluetooth Compatto, Mimetico",
