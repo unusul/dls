@@ -1,6 +1,62 @@
 {
- "generatedAt": "2026-12-04T18:00:24+00:00",
+ "generatedAt": "2026-12-04T18:20:56+00:00",
  "offers": [
+  {
+   "asin": "B0HBXHB1TQ",
+   "title": "Sony WH-1000XM4C Cuffie Wireless con Cancellazione Rumore",
+   "url": "https://www.amazon.it/dp/B0HBXHB1TQ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61geKVSuZDL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 179,
+   "referencePrice": 235.1,
+   "referenceSource": "keepa",
+   "saving": 56.1,
+   "discountPct": 24,
+   "publishedAt": "2026-12-04T18:19:29.901Z",
+   "checkedAt": "2026-12-04T18:19:29.901Z"
+  },
+  {
+   "asin": "B0GZKY262Y",
+   "title": "Sony BRAVIA 2Ⅱ 65\", 4K Smart TV (Google TV), Processore X1,4K Upscaling, Televisione con Dolby Atmos e DTS:X, compatibile con PS5, 65S20M2, Modello 2026",
+   "url": "https://www.amazon.it/dp/B0GZKY262Y?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71L2pjcTIYL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 664,
+   "referencePrice": 764.73,
+   "referenceSource": "keepa",
+   "saving": 100.73,
+   "discountPct": 13,
+   "publishedAt": "2026-12-04T18:18:00.414Z",
+   "checkedAt": "2026-12-04T18:18:00.414Z"
+  },
+  {
+   "asin": "B0H4HCWZVX",
+   "title": "REDMI Note 17 Pro 5G, Smartphone 6+256GB, Sky Blue, Batteria da 8340 mAh",
+   "url": "https://www.amazon.it/dp/B0H4HCWZVX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61E9FYWXmnL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 349.9,
+   "referencePrice": 429.29,
+   "referenceSource": "keepa",
+   "saving": 79.39,
+   "discountPct": 18,
+   "publishedAt": "2026-12-04T18:14:59.448Z",
+   "checkedAt": "2026-12-04T18:14:59.448Z"
+  },
+  {
+   "asin": "B0F2NCQYTX",
+   "title": "Xbox Controller Wireless – Robot White Series X|S, One, PC, TV, dispositivi mobili e altro",
+   "url": "https://www.amazon.it/dp/B0F2NCQYTX",
+   "imageUrl": "https://m.media-amazon.com/images/I/61HY+V2taqL._AC_SX342_SY445_QL70_ML2_.jpg",
+   "category": "Videogiochi",
+   "price": 47.99,
+   "referencePrice": 55.14,
+   "referenceSource": "keepa",
+   "saving": 7.15,
+   "discountPct": 13,
+   "publishedAt": "2026-12-04T18:11:58.775Z",
+   "checkedAt": "2026-12-04T18:11:58.775Z"
+  },
   {
    "asin": "B0FLK3WVPS",
    "title": "GMKtec M10 Plus Mini PC AMD Ryzen 7 7735HS, 8C/16T fino a 4,75GHz, Radeon 680M, 24GB LPDDR5 RAM 512GB SSD, USB4 40Gbps, Triplo Display 4K, WiFi 6E, LAN 2.5G, Windows 11 Pro, Garanzia 3 Anni",
