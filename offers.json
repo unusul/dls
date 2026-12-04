@@ -1,6 +1,34 @@
 {
- "generatedAt": "2026-12-04T17:20:04+00:00",
+ "generatedAt": "2026-12-04T17:30:07+00:00",
  "offers": [
+  {
+   "asin": "B0FMGSJN6H",
+   "title": "JBL Grip, Speaker Bluetooth Compatto, Mimetico",
+   "url": "https://www.amazon.it/dp/B0FMGSJN6H?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71+eUZNnnkL._AC_SY879_.jpg",
+   "category": "Elettronica",
+   "price": 68.99,
+   "referencePrice": 82.96,
+   "referenceSource": "keepa",
+   "saving": 13.97,
+   "discountPct": 17,
+   "publishedAt": "2026-12-04T17:27:28.736Z",
+   "checkedAt": "2026-12-04T17:27:28.736Z"
+  },
+  {
+   "asin": "B0FMGZD7FR",
+   "title": "JBL Grip, Speaker Bluetooth Compatto, Viola",
+   "url": "https://www.amazon.it/dp/B0FMGZD7FR?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71moyaNS3dL._AC_SY879_.jpg",
+   "category": "Elettronica",
+   "price": 68.99,
+   "referencePrice": 76.8,
+   "referenceSource": "keepa",
+   "saving": 7.81,
+   "discountPct": 10,
+   "publishedAt": "2026-12-04T17:25:59.500Z",
+   "checkedAt": "2026-12-04T17:25:59.500Z"
+  },
   {
    "asin": "B08TP4QYT2",
    "title": "Fujifilm Fujinon XF27mm F2.8 R WR",
