@@ -1,6 +1,48 @@
 {
- "generatedAt": "2026-12-04T17:40:09+00:00",
+ "generatedAt": "2026-12-04T17:50:20+00:00",
  "offers": [
+  {
+   "asin": "B0CX95S55W",
+   "title": "JBL Clip 5, Speaker Bluetooth Portatile, Mimetico",
+   "url": "https://www.amazon.it/dp/B0CX95S55W",
+   "imageUrl": "https://m.media-amazon.com/images/I/71CZyK3+WTL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 44.99,
+   "referencePrice": 58.18,
+   "referenceSource": "keepa",
+   "saving": 13.19,
+   "discountPct": 23,
+   "publishedAt": "2026-12-04T17:49:27.952Z",
+   "checkedAt": "2026-12-04T17:49:27.952Z"
+  },
+  {
+   "asin": "B0CX94G62T",
+   "title": "JBL Clip 5 Speaker Bluetooth Portatile, Altoparlante Wireless Compatto, Moschettone Integrato, Waterproof e Resistente alla Polvere IP67, fino a 12 h di Autonomia, App Portable, Nero",
+   "url": "https://www.amazon.it/dp/B0CX94G62T?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/719vYMx4xWL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 44.99,
+   "referencePrice": 51.66,
+   "referenceSource": "keepa",
+   "saving": 6.67,
+   "discountPct": 13,
+   "publishedAt": "2026-12-04T17:47:59.725Z",
+   "checkedAt": "2026-12-04T17:47:59.725Z"
+  },
+  {
+   "asin": "B0CTP1XHBX",
+   "title": "JBL Clip 5 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Integrated Carabiner, Up to 12 Hours of Play, Made i",
+   "url": "https://www.amazon.it/dp/B0CTP1XHBX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81MowyHkrJL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 44.99,
+   "referencePrice": 68.92,
+   "referenceSource": "keepa",
+   "saving": 23.93,
+   "discountPct": 35,
+   "publishedAt": "2026-12-04T17:45:59.057Z",
+   "checkedAt": "2026-12-04T17:45:59.057Z"
+  },
   {
    "asin": "B0G6LCC42J",
    "title": "Nothing Headphone (a) Cuffie Wireless Over Ear con Cancellazione Attiva del Rumore, fino a 135h Autonomia, Hi-Res, Spatial Audio, Controlli Tattili – Nero",
