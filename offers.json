@@ -1,6 +1,34 @@
 {
- "generatedAt": "2026-12-04T17:50:20+00:00",
+ "generatedAt": "2026-12-04T18:00:24+00:00",
  "offers": [
+  {
+   "asin": "B0FLK3WVPS",
+   "title": "GMKtec M10 Plus Mini PC AMD Ryzen 7 7735HS, 8C/16T fino a 4,75GHz, Radeon 680M, 24GB LPDDR5 RAM 512GB SSD, USB4 40Gbps, Triplo Display 4K, WiFi 6E, LAN 2.5G, Windows 11 Pro, Garanzia 3 Anni",
+   "url": "https://www.amazon.it/dp/B0FLK3WVPS",
+   "imageUrl": "https://m.media-amazon.com/images/I/71oMEXE5vfL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 539.96,
+   "referencePrice": 688.96,
+   "referenceSource": "amazon",
+   "saving": 149,
+   "discountPct": 22,
+   "publishedAt": "2026-12-04T17:57:58.444Z",
+   "checkedAt": "2026-12-04T17:57:58.444Z"
+  },
+  {
+   "asin": "B0CX93RKQX",
+   "title": "JBL Clip 5, Speaker Bluetooth Portatile, Blu",
+   "url": "https://www.amazon.it/dp/B0CX93RKQX?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61fgxCyZ2rL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 44.99,
+   "referencePrice": 58.16,
+   "referenceSource": "keepa",
+   "saving": 13.17,
+   "discountPct": 23,
+   "publishedAt": "2026-12-04T17:50:59.389Z",
+   "checkedAt": "2026-12-04T17:50:59.389Z"
+  },
   {
    "asin": "B0CX95S55W",
    "title": "JBL Clip 5, Speaker Bluetooth Portatile, Mimetico",
