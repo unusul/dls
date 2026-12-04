@@ -1,6 +1,62 @@
 {
- "generatedAt": "2026-12-04T15:51:50+00:00",
+ "generatedAt": "2026-12-04T16:59:46+00:00",
  "offers": [
+  {
+   "asin": "B0G1MQVVGZ",
+   "title": "GIGABYTE H610M D3W WIFI6 Scheda Madre - Supporta CPU Intel Core di 14ª generazione, VRM a 5+1+1 fasi, fino a 5600MHz DDR4, 1xPCIe 3.0 M.2, Wi-Fi 6, LAN 1GbE, USB 3.2 Gen 1",
+   "url": "https://www.amazon.it/dp/B0G1MQVVGZ",
+   "imageUrl": "https://m.media-amazon.com/images/I/81tBF5NzWxL._AC_SX679_.jpg",
+   "category": "Informatica",
+   "price": 83.05,
+   "referencePrice": 96.9,
+   "referenceSource": "keepa",
+   "saving": 13.85,
+   "discountPct": 14,
+   "publishedAt": "2026-12-04T16:54:58.546Z",
+   "checkedAt": "2026-12-04T16:54:58.546Z"
+  },
+  {
+   "asin": "B0H294SMWD",
+   "title": "Samsung Galaxy Z Fold8 Ultra, 256GB, Cream [Versione Italiana]",
+   "url": "https://www.amazon.it/dp/B0H294SMWD",
+   "imageUrl": "https://m.media-amazon.com/images/I/715yoQTTz4L._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 1499,
+   "referencePrice": 1960.09,
+   "referenceSource": "keepa",
+   "saving": 461.09,
+   "discountPct": 24,
+   "publishedAt": "2026-12-04T16:50:28.465Z",
+   "checkedAt": "2026-12-04T16:50:28.465Z"
+  },
+  {
+   "asin": "B0H292PF7R",
+   "title": "Samsung Galaxy Z Fold8 Ultra, 256GB, Violet Shadow [Versione Italiana]",
+   "url": "https://www.amazon.it/dp/B0H292PF7R?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71Z1XpR21WL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 1499,
+   "referencePrice": 1922.86,
+   "referenceSource": "keepa",
+   "saving": 423.86,
+   "discountPct": 22,
+   "publishedAt": "2026-12-04T16:12:01.223Z",
+   "checkedAt": "2026-12-04T16:12:01.223Z"
+  },
+  {
+   "asin": "B07RYKZ6NK",
+   "title": "Kensington Supporto per monitor scrivania ergonomico fino a 32\" e 20 kg",
+   "url": "https://www.amazon.it/dp/B07RYKZ6NK?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71mYVlVoSRL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Informatica",
+   "price": 21.99,
+   "referencePrice": 30.78,
+   "referenceSource": "keepa",
+   "saving": 8.79,
+   "discountPct": 29,
+   "publishedAt": "2026-12-04T16:05:59.815Z",
+   "checkedAt": "2026-12-04T16:05:59.815Z"
+  },
   {
    "asin": "B0GVRB5HS2",
    "title": "Acer Scheda di memoria MSC100 Micro SDXC da 128 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 45 MB/s in scrittura, per giochi NS, GoPro, Dash Cam/Action Camera",

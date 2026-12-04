@@ -21,7 +21,8 @@
 </head>
 <body>
 <h1>Offerte verificate</h1>
-<p class="note">Lo sconto è calcolato sul <strong>prezzo più basso degli ultimi 30 giorni</strong>, non sul prezzo consigliato.
+<p class="note">Lo sconto è calcolato sul <strong>prezzo più basso degli ultimi 30 giorni</strong> (se Amazon non lo indica, sulla
+  media degli ultimi 90 giorni secondo Keepa), mai sul prezzo consigliato.
   Prezzi controllati automaticamente su Amazon.it: possono cambiare in ogni momento. <span id="updated"></span></p>
 <div id="offers"></div>
 <p id="empty" hidden>Nessuna offerta attiva in questo momento.</p>
@@ -30,7 +31,8 @@
   const when = (iso) => iso ? new Date(iso).toLocaleString('it-IT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';
   const SOURCES = { amazon: 'minimo a 30 giorni su Amazon', idealo: 'minimo a 30 giorni su idealo',
     'amazon+keepa': 'più basso fra minimo a 30 giorni Amazon e media a 90 giorni Keepa',
-    'amazon+idealo': 'più basso fra minimo a 30 giorni Amazon e idealo' };
+    'amazon+idealo': 'più basso fra minimo a 30 giorni Amazon e idealo', keepa: 'media a 90 giorni su Keepa',
+    'keepa+idealo': 'più basso fra media a 90 giorni Keepa e minimo a 30 giorni idealo' };
 
   function card(o) {
     const el = document.createElement('div');
