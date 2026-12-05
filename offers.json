@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-04T21:01:59+00:00",
+ "generatedAt": "2026-12-05T07:19:50+00:00",
  "offers": [
+  {
+   "asin": "B0CWS5461M",
+   "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
+   "url": "https://www.amazon.it/dp/B0CWS5461M",
+   "imageUrl": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_SX679_.jpg",
+   "category": "Videogiochi",
+   "price": 24.99,
+   "referencePrice": 34.99,
+   "referenceSource": "amazon",
+   "saving": 10,
+   "discountPct": 29,
+   "publishedAt": "2026-12-05T07:19:48.253Z",
+   "checkedAt": "2026-12-05T07:19:48.253Z"
+  },
   {
    "asin": "B0HJ5F2ND8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
