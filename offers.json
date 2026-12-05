@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-05T14:38:24+00:00",
+ "generatedAt": "2026-12-05T17:00:57+00:00",
  "offers": [
+  {
+   "asin": "B093CC7XJQ",
+   "title": "DURACELL AA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR06",
+   "url": "https://www.amazon.it/dp/B093CC7XJQ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71da4GJvB4L._AC_SX300_SY300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 14.99,
+   "referencePrice": 19.4,
+   "referenceSource": "amazon",
+   "saving": 4.41,
+   "discountPct": 23,
+   "publishedAt": "2026-12-05T16:57:49.055Z",
+   "checkedAt": "2026-12-05T16:57:49.055Z"
+  },
   {
    "asin": "B0HJ4ZJ1YV",
    "title": "Smartwatch Chiamate e WhatsApp, 1,85'' Watches Pressione Sanguigna, Frequenza Cardiaca, SpO2, Sonno, 100+ Modalità Sportive, Controllo Vocale, 2 Cinturini, IP67 Regalo per Apple Samsung Android",
