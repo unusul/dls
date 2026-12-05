@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-05T07:19:50+00:00",
+ "generatedAt": "2026-12-05T08:01:58+00:00",
  "offers": [
+  {
+   "asin": "B0HHDYJ1R9",
+   "title": "Orologio Smartwatch Uomo, Schermo AMOLED 1,53, Autonomia 30g, Orologio Militare Uomo Chiamate Bluetooth, Monitoraggio Frequenza Cardiaca/Sonno, Impermeabile IP68, 110 Modalità Sportive",
+   "url": "https://www.amazon.it/dp/B0HHDYJ1R9",
+   "imageUrl": "https://m.media-amazon.com/images/I/710FT0nH7OL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 29.99,
+   "referencePrice": 35.99,
+   "referenceSource": "amazon",
+   "saving": 6,
+   "discountPct": 17,
+   "publishedAt": "2026-12-05T07:58:19.979Z",
+   "checkedAt": "2026-12-05T07:58:19.979Z"
+  },
   {
    "asin": "B0CWS5461M",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per XBOX, PC, PS5",
