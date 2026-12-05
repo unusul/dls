@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-05T13:28:20+00:00",
+ "generatedAt": "2026-12-05T14:01:16+00:00",
  "offers": [
+  {
+   "asin": "B0GWN8FYTQ",
+   "title": "LG OLED evo AI 55 Pollici, Serie C6 2026 Smart TV 4K - OLED55C64LA",
+   "url": "https://www.amazon.it/dp/B0GWN8FYTQ?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81LSC+j6vZL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 999,
+   "referencePrice": 1189,
+   "referenceSource": "idealo",
+   "saving": 190,
+   "discountPct": 16,
+   "publishedAt": "2026-12-05T13:54:19.506Z",
+   "checkedAt": "2026-12-05T13:54:19.506Z"
+  },
   {
    "asin": "B0GXLCJZWB",
    "title": "Meta Glasses, AI glasses Fury, Arenaria, Lenti ambra scura",
