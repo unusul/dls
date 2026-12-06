@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-06T11:26:08+00:00",
+ "generatedAt": "2026-12-06T11:50:54+00:00",
  "offers": [
+  {
+   "asin": "B0FG2J9ZNM",
+   "title": "DURACELL AAA Batterie Alcaline Plus (Confezione da 20) 1.5V, LR03",
+   "url": "https://www.amazon.it/dp/B0FG2J9ZNM?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/81-Tle+zjZL._AC_SX679_.jpg",
+   "category": "Elettronica",
+   "price": 14.99,
+   "referencePrice": 20.57,
+   "referenceSource": "amazon",
+   "saving": 5.58,
+   "discountPct": 27,
+   "publishedAt": "2026-12-06T11:49:49.255Z",
+   "checkedAt": "2026-12-06T11:49:49.255Z"
+  },
   {
    "asin": "B08XJPC2Y6",
    "title": "UGREEN Cavo USB Type-C 3.0 5Gbps 3A Ricarica Rapida Nylon Intrecciato (2M)",
