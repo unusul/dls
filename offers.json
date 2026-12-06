@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-06T07:48:50+00:00",
+ "generatedAt": "2026-12-06T09:38:00+00:00",
  "offers": [
+  {
+   "asin": "B0CR6JND4M",
+   "title": "UGREEN 9 in 1 Docking Station e Supporto per Console Portatili da Gioco",
+   "url": "https://www.amazon.it/dp/B0CR6JND4M?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/71IIesnbOrL._AC_SY300_SX300_QL70_ML2_.jpg",
+   "category": "Elettronica",
+   "price": 44.99,
+   "referencePrice": 49.99,
+   "referenceSource": "amazon",
+   "saving": 5,
+   "discountPct": 10,
+   "publishedAt": "2026-12-06T09:37:19.587Z",
+   "checkedAt": "2026-12-06T09:37:19.587Z"
+  },
   {
    "asin": "B0CWS6WV23",
    "title": "Turtle Beach Recon 70 Cuffie multipiattaforma con cavo per PS5, PC, XBOX",
