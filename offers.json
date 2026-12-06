@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-06T11:09:38+00:00",
+ "generatedAt": "2026-12-06T11:26:08+00:00",
  "offers": [
+  {
+   "asin": "B08XJPC2Y6",
+   "title": "UGREEN Cavo USB Type-C 3.0 5Gbps 3A Ricarica Rapida Nylon Intrecciato (2M)",
+   "url": "https://www.amazon.it/dp/B08XJPC2Y6?th=1",
+   "imageUrl": "https://m.media-amazon.com/images/I/61bDJpFDUQL._AC_SY879_.jpg",
+   "category": "Informatica",
+   "price": 10.99,
+   "referencePrice": 13.99,
+   "referenceSource": "amazon",
+   "saving": 3,
+   "discountPct": 21,
+   "publishedAt": "2026-12-06T11:24:18.478Z",
+   "checkedAt": "2026-12-06T11:24:18.478Z"
+  },
   {
    "asin": "B0HJ5JXBS8",
    "title": "Smartwatch Uomo Donna, Chiamate Bluetooth, Pressione Sanguigna, Frequenza Cardiaca, Display 1,85'', IP67, 100+ Sport Orologio, Assistente Vocale IA, 2 Cinturini, Per Apple Samsung Xiaomi Android",
